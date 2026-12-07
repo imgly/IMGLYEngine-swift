@@ -10,8 +10,8 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "IMGLYEngine",
-      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.88.0-rc.1/IMGLYEngine-v1.88.0-rc.1.xcframework.zip",
-      checksum: "6751a7e75df974ac8fa9ed0d46e7bea4076ae866eea5b4f3dc12096910a7e173",
+      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.88.0-rc.2/IMGLYEngine-v1.88.0-rc.2.xcframework.zip",
+      checksum: "cf0b0d142dfa3103e1e772156b689d0b3e8a52743e5dac3596dbbf1a7e62a74d",
     ),
   ],
 )
