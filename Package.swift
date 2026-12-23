@@ -112,13 +112,13 @@ let package = Package(
   targets: [
     .binaryTarget(
       name: "IMGLYEngine",
-      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.89.0/IMGLYEngine-v1.89.0.xcframework.zip",
-      checksum: "a6f8a04eaded62f19a4ccecd0fc3207c3960757e7129e2af13d7b58ac3a8ba36",
+      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.89.1-rc.0/IMGLYEngine-v1.89.1-rc.0.xcframework.zip",
+      checksum: "406cc9e3e71e2ab4cc454ce73cb51d6559a232fa1eea03acd0112a8fa1b3f9bd",
     ),
     .binaryTarget(
       name: "IMGLYTraitsRust",
-      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.89.0/IMGLYTraitsRust-v1.89.0.xcframework.zip",
-      checksum: "1fe2a31308c5b4d82c426db58550234771bd8280a830e55eac2b1ecfd54751e8",
+      url: "https://cdn.img.ly/packages/imgly/cesdk-swift/1.89.1-rc.0/IMGLYTraitsRust-v1.89.1-rc.0.xcframework.zip",
+      checksum: "8b2485508b459237c475f40342714469c2f3f2e8934bd1c25d57af921539b3b0",
     ),
     // One registration file per trait, compiled only when its trait is enabled. A disabled trait's code is
     // never referenced, so the linker leaves it out of the app.
